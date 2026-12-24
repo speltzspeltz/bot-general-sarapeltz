@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://bot-general.sarapeltz.com/sitemap.xml
