@@ -226,28 +226,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 <header class="ghero lav"><img src="/assets/business-owner.webp" alt="A velvet character for business owners, holding a briefcase" width="150" fetchpriority="high">
 <h1 class="grad-deep">How to build AI employees in Claude</h1><p class="by">By Sara Peltz · 26 December 2026, updated 29 December</p></header>
 <article class="art"><div>
-<p>Make a project in Claude, tell it what the job is, and give it 1 page of facts about your business. That's an AI employee. The free plan lets you make up to 5 projects, so you could have 5 of them.</p>
-<p>You don't need any code. Give yourself about an hour for the first one, mostly because you'll have to hunt down your own prices.</p>
-<p>I use Claude for most of my actual work. My Grok bots tell me what needs doing, and then I go into Claude and do it. So here's how to set it up properly.</p>
+<p>To build an AI employee in Claude, you make a project, tell it what the job is, and give it 1 page of facts about your business. That's really it, and you don't need any code. On the free plan you can have up to 5 projects, so that's 5 employees if you want them.</p>
+<p>I'd give yourself about an hour for the first one. Most of that is going to be you trying to remember what you charge for things and where you wrote it down.</p>
+<p>I use Claude for most of my own work. I have a team of bots in Grok that tell me what needs doing, and then I go into Claude and actually do it. So let me show you how to set it up properly.</p>
 
 <h2>First, a word about doughnuts</h2>
-<p>Once, at home, we asked ChatGPT for a Paleo doughnut recipe. It said the batter would be scoopable. I stuck in the ice cream scoop, pressed the lever, and nothing happened. It was soup.</p>
+<p>I know, I know, you came here for AI. But this explains it better than anything else I can think of.</p>
+<p>Once, at home, we asked ChatGPT for a Paleo doughnut recipe. (ONE MINUTE, Sara, I didn't think you were the Paleo type!) It told us that the batter would be scoopable. So I got out the ice cream scoop, stuck it in and pressed the lever, and... nothing. Because it was soup.</p>
 <p>Har, har.</p>
-<p>About 5 spoons of tapioca starch later, I had a dough I could roll, and they came out REALLY tasting like doughnuts.</p>
-<p>I learned 2 things that work for AI employees as well. The AI is very good at telling you <em>how</em>, once you tell it what's in your cupboard. And you still need to look at the batter.</p>
-<p>Your business facts are the cupboard. It's very tempting to skip that part and then complain that the doughnuts are useless.</p>
+<p>So I started adding tapioca starch, and about 5 spoons later I had a dough that I could actually roll. And they came out REALLY tasting like doughnuts!</p>
+<p>And it's just like that with your business. AI is great at giving you the recipe, but it can only work with what you've told it, and you still have to look in the bowl and say, "Um, that's soup." So most of what I'm going to show you here is about telling it the right things, and then checking.</p>
 
 <h2>What's a project in Claude?</h2>
-<p>Think of it as a desk. The instructions and files you leave on it are still there tomorrow, and every chat you start at that desk can see them.</p>
-<p>A normal chat is more like stopping somebody in the street. They might be very clever, but they've never heard of you.</p>
-<p>So 1 desk gets 1 job. If your secretary and your bookkeeper share, you'll get invoice reminders that sound like birthday cards.</p>
+<p>It's a place in Claude where your instructions and your files stay put. So if you tell it once that you don't work on Fridays, then every new chat that you open inside that project already knows.</p>
+<p>If you use an ordinary chat, you'll have to explain your business again every time you start a new one, and you'll get fed up of that very quickly.</p>
+<p>Make a separate project for each job. I know it's tempting to have one big one that does everything, but then it's got the instructions for your customer emails and your invoices all mixed up together, and you won't get such good work out of it.</p>
 
 <h2>Step 1: Make the project</h2>
-<p>Open Claude in your browser, click Projects on the left, then New Project. Name it after the job, like "Quotes" or "Customer emails". You're going to have a few of these, and "Test 2 final" won't mean anything to you in March.</p>
-<p>If you see a switch called "Project coordinator", turn it off. That gives you the simple kind, which is all you need here.</p>
+<p>Open Claude in your browser. On the left you'll see Projects, so click on that and then on New Project. Give it a name that tells you what it does, like "Customer emails" or "Quotes", because you'll probably end up with a few.</p>
+<p>You might see a switch that says "Project coordinator". Turn that off for now. You'll get the simple kind of project, and it's all you need for this.</p>
 
 <h2>Step 2: Write the instructions</h2>
-<p>Click "Set project instructions", paste this in, and save. Swap the bits in square brackets for your own.</p>
+<p>Click on "Set project instructions", paste this in, and save it. The square brackets are for you to fill in.</p>
 <pre id="prompt">You work for [business name]. You have 1 job: [the job, in 1 line].
 
 What I'll give you: [for example, a customer's message]
@@ -263,7 +263,7 @@ Things to leave to me: [refunds, complaints, anything over £500]
 Write like this: [paste 2 things you've written that sound like you]
 Never use these words: [for example, "delve", "elevate", "I hope this finds you well"]</pre>
 <p><button class="btn copy" type="button" data-for="prompt">Copy the prompt</button></p>
-<p>Here's what one looks like filled in, for a pretend cake business:</p>
+<p>It can feel a bit strange to fill in the first time, so here's what it looks like for a pretend cake business:</p>
 <pre id="example">You work for Crumbs. You have 1 job: draft replies to people asking about birthday cakes.
 
 What I'll give you: a WhatsApp message from a customer
@@ -274,10 +274,10 @@ Before you start, check the fact file in this project. Use only what's in there 
 If something is missing or unclear, ask me up to 2 questions first. Don't fill the gap with a guess.
 
 Things to leave to me: wedding cakes, allergies, and anybody who's upset</pre>
-<p>Look at "allergies" sitting there in the last line. You do NOT want an AI making confident statements about nuts. Have a think about what the nuts are in your business, and put them on that line.</p>
+<p>Have a look at the last line, where it says allergies. That's really important! You don't want AI telling a customer that there are definitely no nuts in something. Every business has something like that, where a wrong answer would be a real problem, so think about what it is in yours and put it on that line.</p>
 
 <h2>Step 3: Give it a fact file</h2>
-<p>This is your cupboard. Type up 1 page and add it to the project's files with the + button.</p>
+<p>This is where you tell it all the things about your business that it couldn't possibly know. Type it up on 1 page and add it to the project's files with the + button.</p>
 <pre id="facts">FACT FILE for [business name], updated [date]
 
 What we sell, and what each thing costs:
@@ -292,62 +292,61 @@ What people worry about before they buy, and what I tell them:
 Why people pick us over somebody else:
 Things we don't do:</pre>
 <p><button class="btn copy" type="button" data-for="facts">Copy this</button></p>
-<p>Write it the way you'd say it to a friend. "We don't do fondant, I hate the stuff" is more useful than a page of posh.</p>
-<p>"Things we don't do" saves a lot of trouble. If you don't deliver to Scotland, say so there, or somebody in Glasgow is going to get a very welcoming email.</p>
-<p>When a price changes, update that page. Take the old one out as well, so it isn't choosing between 2 prices.</p>
-<p><strong>If the blank page is staring at you,</strong> let Claude interview you. Start a chat and paste this in:</p>
+<p>Don't try to make it sound professional. Just write it the way you'd say it to a friend. If you don't do fondant because you can't stand the stuff, then write that, because it's a lot more helpful to the AI than a polite sentence that doesn't really say anything.</p>
+<p>And please don't skip the last line, about what you don't do. If you don't deliver to Scotland and you haven't said so, it might very happily tell someone in Glasgow that you'd love to help.</p>
+<p>When your prices change, go back and change them here, and make sure that the old price is gone. If they're both in there, it won't know which one is right.</p>
+<p>If you're sitting there looking at an empty page and you have no idea where to begin, get Claude to ask you the questions. Open a chat and paste this in:</p>
 <pre id="interview">I need to write a 1-page fact file about my business, so that an AI assistant can help me with [the job].
 
 Interview me. Ask 1 question at a time and wait for my answer. If I'm vague, push me for a number or an example.
 
 When you have enough, write the fact file using my own words as much as you can. Put "MISSING" next to anything I couldn't answer.</pre>
 <p><button class="btn copy" type="button" data-for="interview">Copy this</button></p>
-<p>It's a surprisingly good chat. You may discover you don't have a refund policy.</p>
+<p>It's a lovely way to do it, because it's so much easier to answer a question than to write a page about yourself. And you'll probably find a few things that you've never properly decided, like what happens if someone cancels the day before.</p>
 
 <h2>Step 4: Try to catch it out</h2>
-<p>Start a chat in the project and give it these 4 tests:</p>
+<p>Now open a new chat in the project and give it some tests, starting with an easy one:</p>
 <ol>
-<li><strong>An easy message you've already answered.</strong> Is it close to what you wrote?</li>
-<li><strong>A question that isn't in the fact file.</strong> It should ask you. If it makes something up, go back to the instructions and be stricter.</li>
-<li><strong>A cross customer.</strong> Does it stay calm, and does it leave the refund to you?</li>
-<li><strong>Somebody asking for a discount.</strong> Does it cave in? Give it a rule about discounts if it does.</li>
+<li><strong>A message you've already answered.</strong> Does it say more or less what you said?</li>
+<li><strong>A question that isn't in your fact file.</strong> It should ask you about it. If it makes up an answer, go back to the instructions and make them stricter.</li>
+<li><strong>A customer who's upset.</strong> Does it stay nice, and does it leave the refund for you to decide?</li>
+<li><strong>Someone who wants a discount.</strong> If it just gives them one, you'll want to add a rule about that!</li>
 </ol>
-<p>Be mean. It doesn't have feelings, and you'd much rather catch it today than read about it in a review.</p>
+<p>You can be as difficult as you like, it doesn't mind. And every mistake that you find now is one that a customer won't see.</p>
 
 <h2>What do you do when it gets something wrong?</h2>
-<p>Fix the instructions or the fact file. If you only tell it off in the chat, tomorrow's chat may not know about it.</p>
-<p>You can get it to help:</p>
+<p>Go and change the instructions, or the fact file. It's so tempting to just correct it in the chat and carry on, but then you open a new chat tomorrow and it does the same thing again, because nobody changed the rules.</p>
+<p>You can even ask it to help you work out what went wrong:</p>
 <pre id="fix">That draft was wrong because [what was wrong].
 
 Look at your project instructions and the fact file. Which line caused this, or what's missing? Write me 1 new line that would stop it happening again.</pre>
 <p><button class="btn copy" type="button" data-for="fix">Copy this</button></p>
-<p>Then paste the new line into the instructions yourself. Read them through once a month, too. After 20 fixes they can start arguing with each other.</p>
+<p>Then you take the line that it gives you and paste it into the instructions. Every month or so, have a read through the whole thing, because after you've added a lot of rules you'll sometimes find 2 that say the opposite of each other.</p>
 
 <h2>Which AI employee should you build first?</h2>
-<p>A secretary who drafts your replies. You'll know straight away if a reply sounds wrong, because you've written hundreds of them. There's a ready-made prompt in <a href="/how-to-build-an-ai-secretary/">how to build an AI secretary</a>.</p>
-<p>If you freelance, start with quote follow-ups or late invoices. Both prompts are in <a href="/ai-employees-for-freelancers/">AI employees for freelancers</a>.</p>
-<p>I'd leave the marketing one for later, even though it's the most exciting. If it gives you bad advice and you don't know marketing, you won't be able to tell.</p>
+<p>I'd say a secretary that drafts your replies. You've written so many of them yourself that you'll know straight away if something sounds off, and that makes it much easier to train. I've got a prompt all ready for you in <a href="/how-to-build-an-ai-secretary/">how to build an AI secretary</a>.</p>
+<p>If you're a freelancer, you might get more out of one that follows up on quotes, or chases the people who haven't paid you. You'll find both of those in <a href="/ai-employees-for-freelancers/">AI employees for freelancers</a>.</p>
+<p>And I know that everybody wants the marketing one. I would too! But leave it for a bit later, because it might give you an idea that sounds amazing and is actually terrible, and you need to know enough about marketing to be able to tell.</p>
 
 <h2>Is the free plan enough?</h2>
-<p>For 1 or 2 employees, probably. There's a limit on how much you can use Claude, and you'll notice it if you're pasting in long documents or having long chats.</p>
-<p>Starting a fresh chat for each new message helps. The project remembers the instructions, so you don't lose anything.</p>
-<p>I'd wait until you've hit that limit a few times before paying for anything.</p>
+<p>If you've got 1 or 2 employees then it probably is. There's a limit to how much you can use it, and you'll get there faster if you're giving it long documents, or if you carry on in the same chat for days.</p>
+<p>So open a new chat for each new thing. You won't lose anything, because the instructions are in the project.</p>
+<p>If you keep on hitting the limit and it's getting in your way, that's the time to think about paying.</p>
 
 <h2>Should you connect it to your email?</h2>
-<p>I'd leave that for later. Copy and paste for the first 2 weeks, so you see every draft.</p>
-<p>When you do connect it, look at what you're allowing it to do. Reading your inbox and writing drafts are the useful parts. Keep sending for yourself. People can smell an email that nobody checked.</p>
+<p>Not yet. For the first couple of weeks just copy and paste, because then you're reading everything it writes and you'll get to know what it's good at.</p>
+<p>Later on, when you do connect it, it's really helpful to let it read your emails and write drafts. But I'd always keep the sending for yourself. It's your name at the bottom, and it needs to sound like you.</p>
 
 <h2>What should you keep out of it?</h2>
-<p>Passwords, for a start, and bank details. Also your children's names, and anything a customer told you in confidence. If it would make somebody angry with you if it leaked, don't type it.</p>
-<p>Then open Settings, look under Privacy, and turn off the switch that lets your chats help improve their AI. It's a 10-second job.</p>
+<p>Passwords and bank details. Anything personal too, like your children's names, and anything that a customer told you privately. If it would get you into trouble if it leaked, just don't type it in.</p>
+<p>And before you start, go into Settings and then Privacy, and switch off the option that lets them use your chats to help improve their AI. It only takes a few seconds.</p>
 
 <h2>Can you do this in ChatGPT?</h2>
-<p>Yes. ChatGPT has projects too, and everything on this page works in both. The instructions are in the project's ••• menu, under Project settings. On the free plan you can add up to 5 files to a project, and your fact file is only 1 of them.</p>
+<p>Yes, ChatGPT has projects too, and everything I've said here works in the same way. To find the instructions, open the project's ••• menu and go to Project settings. On the free plan you can add up to 5 files to a project, and you only need 1 for your fact file, so that's plenty.</p>
 
 <h2>How many should you build?</h2>
-<p>1, until it works. Then the next one.</p>
-<p>I know, I know, you've got 5 free projects and a whole evening. But every employee needs training. If you hire 5 people on the same Monday, nobody's going to know where the kettle is.</p>
-<p>The marketing employee takes longer to build than all the others, and he's worth it. I go through that one in <a href="/ai-employees-class/">my free class</a>.</p>
+<p>Start with 1, and use it until you're happy with it. I know you've got 5 free projects and you're all excited (I get like that too), but each one needs training, and if you try to train 5 of them in the same week then you'll probably end up not using any of them.</p>
+<p>When you're ready for the marketing one, come and watch <a href="/ai-employees-class/">my free class</a>. I explain what it needs to know and how to use it, and it's the part I have the most fun with :)</p>
 </div></article>
 <aside class="more-g"><div><h2>Read next</h2><ul><li><a href="/how-to-build-an-ai-secretary/">How to build an AI secretary for your small business</a></li><li><a href="/how-to-set-up-ai-employees-for-clients/">How to set up AI employees for your clients</a></li><li><a href="/ai-employees-for-freelancers/">AI employees for freelancers: 4 jobs to hand over first</a></li><li><a href="/how-to-build-ai-employees-in-grok-bot/">How to build AI employees in Grok Bot</a></li></ul></div></aside>
 <section class="cta tl center"><h2>Want to build 3 with me?</h2><p>My free recorded class covers a secretary, a finance helper and the marketing one. You get the notes and a prompt for each.</p><a class="btn" href="/ai-employees-class/#signup">Get the recording</a></section>
