@@ -430,7 +430,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 <div class="ml-form-successBody row-success" style="display: none">
 <div class="ml-form-successContent">
 <h4>Thank you!</h4>
-<p>Yay! The recording's in your inbox, or it will be in a minute. If you find the email in promotions or Spam, drag it into your inbox.</p>
+<p>Yay! The recording is opening now. If it doesn't, <a href="https://bots.sarapeltz.com/rq5t8wkm/">click here to watch it</a>.</p>
 <p><br></p>
 </div>
 </div>
@@ -589,7 +589,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 </script>
 
 <script>
-function ml_webform_success_50281047(){var $=ml_jQuery||jQuery;$('.ml-subscribe-form-50281047 .row-success').show();$('.ml-subscribe-form-50281047 .row-form').hide();$('.signup .consent').hide();}
+function ml_webform_success_50281047(){location.href='https://bots.sarapeltz.com/rq5t8wkm/';var $=ml_jQuery||jQuery;$('.ml-subscribe-form-50281047 .row-success').show();$('.ml-subscribe-form-50281047 .row-form').hide();$('.signup .consent').hide();}
 </script>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
 <script>fetch("https://assets.mailerlite.com/jsonp/1539684/forms/207784432025732940/takel")</script>
@@ -614,6 +614,7 @@ addEventListener('submit', async e => {
   try {
     const r = await (await fetch(f.action, { method: 'POST', body: new FormData(f) })).json();
     if (r.success === true) {
+      location.href = 'https://bots.sarapeltz.com/rq5t8wkm/';
       box.querySelector('.row-success').style.display = 'block';
       box.querySelector('.row-form').style.display = 'none';
       box.querySelector('.consent').style.display = 'none';
