@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://bot-general.sarapeltz.com/how-to-build-ai-employees-in-grok-bot/">
 <meta property="og:image" content="https://bot-general.sarapeltz.com/ai-employees-class/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to build AI employees in Grok Bot", "description": "Set up your first AI employee in Grok Bot: which plan you need, what to connect, what to switch off, and a secretary prompt to copy.", "image": "https://bot-general.sarapeltz.com/ai-employees-class/share.jpg", "inLanguage": "en-GB", "mainEntityOfPage": "https://bot-general.sarapeltz.com/how-to-build-ai-employees-in-grok-bot/", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@type": "Person", "@id": "https://bot-general.sarapeltz.com/#sara", "name": "Sara Peltz", "url": "https://sarapeltz.com/"}, "publisher": {"@type": "Organization", "name": "Sara Peltz, Trained Creatives", "url": "https://sarapeltz.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Free AI employees class", "item": "https://bot-general.sarapeltz.com/ai-employees-class/"}, {"@type": "ListItem", "position": 2, "name": "How to build AI employees in Grok Bot", "item": "https://bot-general.sarapeltz.com/how-to-build-ai-employees-in-grok-bot/"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to build AI employees in Grok Bot", "description": "Set up your first AI employee in Grok Bot: which plan you need, what to connect, what to switch off, and a secretary prompt to copy.", "image": "https://bot-general.sarapeltz.com/ai-employees-class/share.jpg", "inLanguage": "en-GB", "mainEntityOfPage": "https://bot-general.sarapeltz.com/how-to-build-ai-employees-in-grok-bot/", "datePublished": "2026-12-28", "dateModified": "2026-12-29", "author": {"@type": "Person", "@id": "https://bot-general.sarapeltz.com/#sara", "name": "Sara Peltz", "url": "https://sarapeltz.com/"}, "publisher": {"@type": "Organization", "name": "Sara Peltz, Trained Creatives", "url": "https://sarapeltz.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Free AI employees class", "item": "https://bot-general.sarapeltz.com/ai-employees-class/"}, {"@type": "ListItem", "position": 2, "name": "How to build AI employees in Grok Bot", "item": "https://bot-general.sarapeltz.com/how-to-build-ai-employees-in-grok-bot/"}]}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400&family=Manrope:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -212,7 +212,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 .ghero .by{margin-top:18px;font:700 18px Manrope,sans-serif;color:var(--primary)}
 .art{background:#fff;padding:40px 20px}
 .art>div{max-width:720px;margin:auto;color:var(--lav-ink)}
-.art p,.art ul{margin:18px 0 0}.art li{margin-top:8px}.art li::marker{color:var(--teal)}
+.art p,.art ul,.art ol{margin:18px 0 0}.art li{margin-top:8px}.art li::marker{color:var(--teal)}
 .art h2{margin-top:44px;font-size:clamp(1.5rem,3vw,2rem);color:var(--violet);line-height:1.2}
 .art pre{margin:20px 0 0;padding:24px;border-radius:28px;background:rgb(219 196 253/.45);font:16px/1.6 Inter,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
 .art .btn{border:0;cursor:pointer}
@@ -224,72 +224,135 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 <div class="top"><a class="logo" href="/ai-employees-class/">sara <span>peltz</span></a><a class="btn" href="/ai-employees-class/#signup">Free class</a></div>
 <main>
 <header class="ghero lav"><img src="/assets/business-owner.webp" alt="A velvet character for business owners, holding a briefcase" width="150" fetchpriority="high">
-<h1 class="grad-deep">How to build AI employees in Grok Bot</h1><p class="by">By Sara Peltz · 28 December 2026</p></header>
+<h1 class="grad-deep">How to build AI employees in Grok Bot</h1><p class="by">By Sara Peltz · 28 December 2026, updated 29 December</p></header>
 <article class="art"><div>
 <p>Get the Premium plan, download the desktop app and add a bot called Dr. Eggbot. Then tell Dr. Eggbot who you want to hire, and it builds them for you.</p>
-<p>I run my own business this way. Grok Bot decides what needs doing and checks it got done, and I do most of the actual work in Claude.</p>
+<p>Yes, he's really called Dr. Eggbot. You get used to it.</p>
+<p>I run my own business this way. Grok Bot decides what needs doing and checks it got done, and I do most of the actual work in Claude. This is how I set it up, including the parts where you need to be careful.</p>
+
+<h2>What's the difference between a bot and a normal chat?</h2>
+<p>With a normal chat, you start. You ask, it answers, and you copy and paste. If you walk away, it sits there.</p>
+<p>A bot can start by itself, at a time you've set. It does the job inside your apps. Tell it to chase an invoice and it'll dig out the invoice and draft the email, then wait for you to approve it. It carries on when your laptop is shut and you're asleep.</p>
+<p>A few words you'll keep seeing:</p>
+<ul>
+<li><strong>Bot:</strong> Grok's word for an agent. I call mine employees.</li>
+<li><strong>Connector:</strong> the link between your bot and an app you already use, like Gmail. Grok also calls these apps.</li>
+<li><strong>Routine:</strong> a job it does over and over, on a schedule.</li>
+<li><strong>Usage allowance:</strong> how much work your plan covers each week.</li>
+</ul>
+<p>If you've ever managed people, you'll be good at this. The clearer you are about what you want, the more you get back.</p>
 
 <h2>What does Grok Bot cost?</h2>
-<p>It's on the Premium plan and up, about $30 a month. The free plan and the cheaper Plus plan don't include it. There's been 33% off the first month lately, so check the price before you pay.</p>
-<p>All your bots share 1 weekly allowance. If you'd rather start free, you can <a href="/how-to-build-ai-employees-in-claude/">build AI employees in Claude</a>.</p>
+<p>It's on the Premium plan and up, about $30 a month. The free plan and the cheaper Plus plan don't include it. There's been 33% off the first month lately, so check the total before you pay.</p>
+<p>Is it worth it? I did the sums for my class. Say you hired 3 people for 10 hours a week each, at $20 an hour. That's $600 a week, or about $2,600 a month. For $30 you'd get 1 of them for an hour and a half. She'd just about find the bathroom.</p>
+<p>If you use it very heavily, you could end up needing the $100 plan. All your bots share 1 weekly allowance, and chatting to Grok uses it up too.</p>
+<p>Before you pay, 2 things to know:</p>
+<ul>
+<li>If you already pay for SuperGrok, open the Grok Bot app first. You might already have it.</li>
+<li>If you want to leave, cancel at least 24 hours before it renews.</li>
+</ul>
+<p>If you'd rather start free, you can <a href="/how-to-build-ai-employees-in-claude/">build AI employees in Claude</a>.</p>
 
 <h2>Step 1: Sign up, and switch off data sharing</h2>
-<p>Download the desktop app from grok.com and sign in. The desktop app can work with files on your computer, if you let it.</p>
-<p>During sign-up there's a switch for sharing your data. Mine was on when I got there. Turn it off, so what you type isn't used to train the AI.</p>
+<p>Sign up at grok.com and download the desktop app. You can use it in a browser too, and there's nothing to install. I use the desktop one because it can work with files on my computer, if I let it.</p>
+<p>During sign-up there's a switch for sharing your data. Mine was ON when I got there. Turn it off, so what you type isn't used to train the AI.</p>
+<p>It'll also ask you a few of those "how did you hear about us" questions. Say whatever you like.</p>
 
 <h2>Step 2: Add Dr. Eggbot</h2>
-<p>Grok Bot will offer you a general assistant straight away. Leave it for now.</p>
-<p>Click the apps button at the bottom left, find the bot templates and add Dr. Eggbot. It's a bot that builds other bots, and I get better employees from it than when I write one from scratch. I renamed mine Builder.</p>
+<p>Grok Bot will introduce itself as your new personal assistant, very sweetly. Ignore it for now.</p>
+<ol>
+<li>Click the apps button at the bottom left.</li>
+<li>Find the bot templates.</li>
+<li>Choose Dr. Eggbot and add him.</li>
+</ol>
+<p>He's a bot that builds other bots, and Grok made him for exactly that. You <em>can</em> write a bot from scratch, but it won't come out as good.</p>
+<p>Then tell him: "Rename yourself Builder." When you've got a list of bots down the side of your screen, you want to know at a glance which one fixes the others.</p>
 
 <h2>Step 3: Hire a secretary first</h2>
-<p>Paste this to Dr. Eggbot. These are rules I give my own secretary.</p>
-<pre id="g1">Build me a bot called Secretary. Its 1 job is to read my messages and tell me what to do next.
+<p>Paste this to him. These are rules I give my own secretary.</p>
+<pre id="hire">Build me a bot called Secretary. Its 1 job is to read my messages and tell me what to do next.
 
 Its rules:
 - Wait until I say I'm here before you give me any updates.
 - Tell me 1 thing at a time. Keep it short.
 - Read the whole email thread, and check what I've already sent, before you tell me to do something.
 - Write drafts only. I send them.
+- If something has been waiting for my answer for more than a day, nudge me.
 - Before I finish for the day, check every open job and tell me if I can stop.
 
 Before you build it, ask me what my business does and what counts as urgent.</pre>
-<p><button class="btn copy" type="button" data-for="g1">Copy this</button></p>
-
+<p><button class="btn copy" type="button" data-for="hire">Copy this</button></p>
+<p>The "1 thing at a time" rule is there for my sanity. Leave a bot to its own devices and it'll go through absolutely everything, and hand you a huge list of things you're really not that interested in.</p>
+<p>And "check what I've already sent" is there because there's nothing more annoying than being told to pay a bill you paid this morning. Do you not read my email?!</p>
 
 <h2>Step 4: Connect your apps</h2>
-<p>Your secretary will ask for your email and calendar. Open the settings for each app and choose what she can do alone. For Gmail I'd go with:</p>
+<p>Your secretary will ask for the apps she needs, like your email and calendar. Click connect for the ones that help her do the job, and leave out anything private.</p>
+<p>Then decide what she's allowed to do alone. Look at the settings for each connected app. For Gmail I'd go with:</p>
 <ul>
-<li><b>Reading emails:</b> always allow</li>
-<li><b>Writing drafts:</b> always allow</li>
-<li><b>Sending:</b> needs approval</li>
-<li><b>Deleting:</b> needs approval</li>
+<li><strong>Reading emails: always allow.</strong> She can't help with emails she can't see.</li>
+<li><strong>Writing drafts: always allow.</strong> A draft goes nowhere until you send it.</li>
+<li><strong>Sending: needs approval.</strong> You read it first, so it still sounds like you.</li>
+<li><strong>Deleting: blocked.</strong> You can do your own deleting.</li>
 </ul>
+<p>There's also a general setting called Auto-review. It's on by default, and it lets safe jobs through and stops to ask you about risky ones. Leave it on. Underneath it you can add your own rules in plain words, like "send an email" with "Ask first".</p>
 
 <h2>Step 5: Tell her about your business</h2>
-<p>She can read your whole inbox and still get it wrong. Say one man writes "urgent" on every email, and the client who pays most of your bills just asks a quiet question. She'll put him first unless you've told her.</p>
-<p>So tell her who your best customers are, what you sell, and what you keep forgetting to do.</p>
+<p>She can read your whole inbox and still get it wrong. Say 1 man writes "urgent" on every email, and the client who pays most of your bills just asks a quiet question. She'll put him first unless you've told her.</p>
+<p>So sit down and have a proper chat with her. Start with "I want to give you some information about my business", and answer these:</p>
+<ul>
+<li>What do you do, and what brings in the most money?</li>
+<li>What's your goal for the next 12 months?</li>
+<li>Who are your best customers, and who do you turn away?</li>
+<li>Who comes first, however small their request?</li>
+<li>What does a normal week look like?</li>
+<li>What do you put off, or forget?</li>
+<li>Which days and times are off limits?</li>
+<li>How do you sound? Paste in 3 things you've written.</li>
+</ul>
+<p>I have 20 of these questions, and you get all of them with <a href="/ai-employees-class/">my free class</a>. Skip any that don't fit you. The point is that she understands what you care about and doesn't just assume, because assuming is where the trouble starts.</p>
+
+<h2>What does a day with her look like?</h2>
+<p>I come in and say "Hi, I'm in. What do I do today?" She gives me 1 thing. I do it, and she gives me the next.</p>
+<p>If it's a job for Claude, I take her instructions over there and do the work. Every so often she or one of the others has such a good idea that I say, "Yeah, go ahead, just do it."</p>
+<p>At the end of the day I ask if I can leave the office. She checks every open job and tells me if it's safe. (The office is wherever my laptop is. It still feels fantastic.)</p>
 
 <h2>What do you do when a bot gets it wrong?</h2>
-<p>Snitch on it. Go to Dr. Eggbot and say what happened, and he'll change the bot's rules.</p>
-<pre id="g2">Secretary booked a call at 3:30, when I'm never free. Change her rules so it doesn't happen again.</pre>
-<p><button class="btn copy" type="button" data-for="g2">Copy this</button></p>
-
-<p>Expect a few hours of this at the start. A new person in the office would take longer.</p>
+<p>Snitch on it.</p>
+<p>Really. Don't argue with the secretary. Leave the mistake where it is, go to Dr. Eggbot, and tell on her. He'll look at what happened and change her rules, so she follows the new ones from then on.</p>
+<pre id="snitch">Secretary booked a call at 3:30, when I'm never free. Change her rules so it doesn't happen again.</pre>
+<p><button class="btn copy" type="button" data-for="snitch">Copy this</button></p>
+<p>If you can't even explain what went wrong, use this one:</p>
+<pre id="snitch2">Please check my last conversation with Secretary. I can't have this happen again. Tell me what caused it, and change her rules.</pre>
+<p><button class="btn copy" type="button" data-for="snitch2">Copy this</button></p>
+<p>Expect a few hours of this at the start. A new person in the office would take longer, and you couldn't snitch on her to an egg.</p>
 
 <h2>What should you never type into it?</h2>
-<p>Passwords. Those go in the Vault, under Settings. I'd also keep out your children's names, your date of birth and anything a client would be upset to see leaked.</p>
-<p>Don't connect your bank either. Upload a statement at the end of the month if you want a bot to look at your money.</p>
+<p>Passwords. Those go in the Vault, under Settings. I'd also keep out your family's names and birthdays, and anything a client would be upset to see leaked.</p>
+<p>I'd leave your credit card out of the Vault too. A card saved there can be used at checkout without asking you each time. If a bot wants to buy something, you can pay for it yourself.</p>
+<p>And don't connect your bank. If you want a bot to look at your money, upload a statement at the end of the month.</p>
+<p>If you're wondering what a bot knows about you, ask it: "What do you remember about me?" There's no page to look it up on. You can tell it to forget things, too.</p>
 
 <h2>How do you stop it using up your allowance?</h2>
-<p>Ask Dr. Eggbot which bot is costing you the most. A bot that checks something every hour can get through a week's allowance in a day, so once each morning is usually plenty.</p>
+<p>Look in Settings, under usage, to see where it's going. Then ask Dr. Eggbot:</p>
+<pre id="audit">Audit my usage. Which bots and routines are costing the most, and how can I bring that down without losing anything I need?</pre>
+<p><button class="btn copy" type="button" data-for="audit">Copy this</button></p>
+<p>Routines that run too often are the usual culprit. A bot that checks something every hour can get through a week's allowance in a day. Once each morning is usually plenty. Nothing in my inbox needs to be looked at 24 times.</p>
 <p>Leave auto top-up off, or you could pay for extra without noticing.</p>
 
 <h2>Does it work when your computer is off?</h2>
-<p>Yes. Your bots work on a computer in the cloud, so they carry on after you shut your laptop. If a scheduled job needs your OK, the request runs out after about 30 minutes, and you'll have to ask again.</p>
-<p>If you have an internet filter, talk to your filter company first. Grok Bot can go online through its own computer, where your filter doesn't reach.</p>
+<p>Yes. Your bots share a computer in the cloud, which is really a server in some enormous data centre, so they carry on after you shut your laptop. They can only use <em>your</em> computer if you allow it.</p>
+<p>If a scheduled job needs your OK and you're not around, the request runs out after about 30 minutes, and you'll have to ask again. So don't schedule something for 3AM that needs you to press a button.</p>
+<p>Check the time zone in Settings as well. It normally gets it right, but you don't want your 8AM briefing arriving at midnight.</p>
+
+<h2>What if you have an internet filter?</h2>
+<p>Talk to your filter company before you pay for anything. Grok Bot can go online through its own computer in the cloud, where your filter doesn't reach.</p>
+<p>There's a setting that sends the bot's browsing through your own internet, so your filter's rules should apply. Some filters will still block it, and you'd have to ask them to allow it. Some won't.</p>
 
 <h2>Who should you hire next?</h2>
-<p>Somebody to chase your invoices, then somebody for marketing. The marketing one takes the most training, and I go through it in <a href="/ai-employees-class/">my free class</a>.</p>
+<p>Somebody to watch your money. The Finance Geek spots what you shouldn't be paying for, and chases the client who's "just about to pay". He works from your invoices and those monthly statements.</p>
+<p>After that, marketing. My Growth Guy has 4 bots working under him, for product, price, place and promotion. When sales are slow, you can ask him which of the 4 is the problem before you spend money on an ad.</p>
+<p>To keep them tidy, right-click a bot and move it into a section. I have Office, Marketing, Money and Lab. The Lab is for Dr. Eggbot and anything I'm still testing.</p>
+<p>The marketing one takes the most training, because you need to know enough to say "that's a terrible idea". I go through it in <a href="/ai-employees-class/">my free class</a>.</p>
 </div></article>
 <aside class="more-g"><div><h2>Read next</h2><ul><li><a href="/how-to-build-an-ai-secretary/">How to build an AI secretary for your small business</a></li><li><a href="/how-to-set-up-ai-employees-for-clients/">How to set up AI employees for your clients</a></li><li><a href="/ai-employees-for-freelancers/">AI employees for freelancers: 4 jobs to hand over first</a></li><li><a href="/how-to-build-ai-employees-in-claude/">How to build AI employees in Claude</a></li></ul></div></aside>
 <section class="cta tl center"><h2>Want to build 3 with me?</h2><p>My free recorded class covers a secretary, a finance helper and the marketing one. You get the notes and a prompt for each.</p><a class="btn" href="/ai-employees-class/#signup">Get the recording</a></section>
